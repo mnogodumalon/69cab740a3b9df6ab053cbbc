@@ -1,0 +1,1 @@
+- Regulatorien-Verwaltung (regulatorien_verwaltung): titel[string/text], kategorie[lookup/radio], geltungsbereich[string/text], beschreibung[string/textarea], rechtsgrundlage[string/text], gueltig_ab[date/date], gueltig_bis[date/date], berichtspflicht_turnus[lookup/select], status_regulierung[lookup/radio], anmerkungen[string/textarea]
